@@ -1,0 +1,67 @@
+<<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Connect Café</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="hero-content">
+      <h1>Welcome to The Connect Café ☕</h1>
+      <p>Your one-stop hub for printing, internet access, and digital services.</p>
+      <button onclick="scrollToSection('about')">Discover More</button>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <h2>About The Connect Café</h2>
+    <p>
+      The Connect Café is your local space to work, print, and get online.  
+      Whether you’re sending emails, creating resumes, or applying for jobs —  
+      we’re here to make digital life simple and accessible for everyone.
+    </p>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials">
+    <h2>What Our Customers Say 💬</h2>
+    <div class="testimonial-container">
+      <div class="testimonial">
+        <p>"I got my CV designed here and even applied for jobs online — super helpful!"</p>
+        <h4>- Thando M.</h4>
+      </div>
+      <div class="testimonial">
+        <p>"Their printing and Wi-Fi services are fast and affordable!"</p>
+        <h4>- Sipho K.</h4>
+      </div>
+      <div class="testimonial">
+        <p>"The staff really care. They helped me book my Home Affairs appointment easily."</p>
+        <h4>- Zanele D.</h4>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section class="contact">
+    <h2>Get In Touch 📩</h2>
+    <p>Need help with printing, applications, or bookings? Send us a message below.</p>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <textarea id="message" rows="4" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+    <p id="formMessage"></p>
+  </section>
+
+  <footer>
+    <p>© 2025 The Connect Café | Designed with ❤️ to keep you connected</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
